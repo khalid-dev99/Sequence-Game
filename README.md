@@ -17,7 +17,7 @@ After the user inputs their answers, the program compares them to the correct on
 - 👍 Good job!
 - ❗ Better luck next time!
 _____________________________________________________________________________________________________________________________________________________________________________________________
-🧠 Concepts Used
+🧠 Concepts Used:
 
 Arrays (including 2D arrays)
 
@@ -27,7 +27,7 @@ Conditional statements
 
 Simple logic and comparison
 ______________________________________________________________________________________________________________________________________________________________________________________________
-📈 Future Ideas
+📈 Future Ideas:
 
 Add more sequences
 
